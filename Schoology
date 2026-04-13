@@ -1,3 +1,30 @@
-https://sites.google.com/view/classroom6x/
-Unbloked
-Non-Restricted
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body { id: "body"; height: 100vh; overflow: hidden; }
+  #basketball { 
+    transition: all 0.5s ease-in-out; 
+    width: 75px; 
+    position: absolute; 
+    bottom: 0; 
+    left: 45%; 
+  }
+  #basketball.up { bottom: 300px; }
+</style>
+</head>
+<body id="body">
+  <img src="https://thumbs.dreamstime.com/b/basketball-ball-transparent-checkered-background-realistic-vector-illustration-91566559.jpg" id="basketball">
+  <button onclick="shoot()">Shoot!</button>
+
+  <script>
+    function shoot() {
+      var ball = document.getElementById('basketball');
+      ball.classList.add('up');
+      setTimeout(function(){
+        ball.classList.remove('up');
+      }, 500);
+    }
+  </script>
+</body>
+</html>
